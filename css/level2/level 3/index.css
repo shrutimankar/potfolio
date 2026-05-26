@@ -1,0 +1,32 @@
+ div {
+    height: 100px;
+    width: 100px;
+    display: inline-block;
+    border: 2px solid black;
+ }
+ #container {
+    width: 800px;
+    height: 100px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    flex-direction: row;
+    
+ }
+ #box1 {
+    background-color: rgb(197, 129, 99);
+ }
+ #box2 {
+    background-color: rgb(93, 166, 126);
+    flex-shrink: 0.5;
+ }
+ #box3 {
+    background-color: rgb(158, 213, 226);
+ }
+ #box4 {
+    background-color: rgb(169, 64, 171);
+ }
+ #box5{
+    background-color: rgb(191, 127, 44);
+ }
